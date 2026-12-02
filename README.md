@@ -4,9 +4,9 @@
 
 # 🎵 NLSound — AROMA-Next Edition
 
-### System-level Android Hi-Fi Audio Enhancement Module with Material 3 Touch GUI in Recovery (Powered by [AROMA-Next-Installer (`ANI`) V26.11-RC5](https://github.com/Miustone/AROMA-Next-Installer))
+### System-level Android Hi-Fi Audio Enhancement Module with Full Material 3 Touch GUI in BOTH Recovery & Root Apps (Powered by [AROMA-Next-Installer (`ANI`) V26.12-RC4](https://github.com/Miustone/AROMA-Next-Installer))
 
-[![AROMA-Next](https://img.shields.io/badge/ANI-V26.11--RC5%20Touch%20GUI-111111?style=for-the-badge&logo=android)](https://github.com/Miustone/AROMA-Next-Installer)
+[![AROMA-Next](https://img.shields.io/badge/ANI-V26.12--RC4%20Touch%20GUI-111111?style=for-the-badge&logo=android)](https://github.com/Miustone/AROMA-Next-Installer)
 [![Upstream](https://img.shields.io/badge/Upstream-Briclyaz%2FNLSound%20v4.5-0969DA?style=for-the-badge&logo=github)](https://github.com/Briclyaz/NLSound)
 [![Root](https://img.shields.io/badge/Root-Magisk%20%7C%20KernelSU%20%7C%20APatch-orange?style=for-the-badge&logo=android)](https://github.com/Briclyaz/NLSound)
 [![Recovery](https://img.shields.io/badge/Recovery-TWRP%20%7C%20OrangeFox%20%7C%20AERA-2EA043?style=for-the-badge)](https://github.com/Miustone/AROMA-Next-Installer)
@@ -17,6 +17,10 @@
 </div>
 
 ---
+
+> [!IMPORTANT]
+> **🚀 FULL TOUCH GUI EVERYWHERE — Bye-bye Volume-Key menus! (`ANI V26.12-RC4`)**
+> Flash **ANY** ANI ZIP (Modules, AnyKernel3 Kernels, `NLSound`, Demo, ANF Filemanager, DFE+RO2RW) directly inside **Magisk, KernelSU & APatch Manager** or **Custom Recovery** — opens the **exact same 60–120Hz Material 3 Touch GUI + Stereo Speaker Audio**, with **1-Tap Recovery Handover** (`openrecoveryscript` + preset replay) for live partition writes! *(Automatic Volume-Key fallback on Android <10 / headless)*
 
 ## 📸 Screenshots (Recovery Touch GUI)
 
@@ -65,8 +69,8 @@ With **[AROMA-Next-Installer](https://github.com/Miustone/AROMA-Next-Installer)*
 
 | Environment | Installer Experience | Highlights |
 | :--- | :--- | :--- |
-| **Custom Recovery** (`TWRP`, `OrangeFox`, `AERA`, `PitchBlack` — `BOOTMODE=0`) | **🎨 `ANI` V26.11-RC5 Material 3 Touch GUI** | **AMOLED Modern** Material 3 You default theme (**Monochrome White** default + **8 Live Accents**), **17 redesigned Material 3 icons**, punch-hole-safe **Top Status Bar**, 1-tap stay-open **Appearance Bottom Sheet**, lossless **PNG screenshots**, live SmartPA/DAC dashboard, **1-Tap Audiophile Preset**, **1-Tap Profile Restore**, all 15 options across **4 touch screens**, and integrated **AROMA-Next-Filemanager (`ANF`)** with 1-tap **Bootloop-Saver**! |
-| **Booted Android** (`Magisk`, `KernelSU`, `APatch` App — `BOOTMODE=1`) | **⌨️ Built-In `ANI` Volume Key Selector** | Automatically renders the **exact same `aroma-config`** (`menubox`, `form`, `checkbox`, `selectbox`, `viewbox`) via native C `/dev/input` Volume Keys with **Go Back navigation** (`<- Go Back` / `VOL-` long-press) and `--preset` replay — zero duplicate code! |
+| **Custom Recovery** (`TWRP`, `OrangeFox`, `AERA`, `PitchBlack` — `BOOTMODE=0`) | **🎨 `ANI` V26.12-RC4 Material 3 Touch GUI** | **AMOLED Modern** Material 3 You default theme (**8 Live Accents**, **7 Fonts**, **5 Live UI Sound Packs**, **Full-Screen Landscape Rotation**), punch-hole-safe **Top Status Bar**, 1-tap stay-open **Appearance Bottom Sheet**, lossless **PNG screenshots**, live SmartPA/DAC dashboard, **1-Tap Audiophile Preset**, **1-Tap Profile Restore**, all 15 options across **4 touch screens**, and integrated **AROMA-Next-Filemanager (`ANF`)** with 1-tap **Bootloop-Saver**! |
+| **Booted Android** (`Magisk`, `KernelSU`, `APatch` App — `BOOTMODE=1`, Android 10–17+) | **🚀 FULL `ANI` Touch GUI + Stereo Speakers!** | **Bye-bye Volume-Key menus!** Opens the **exact same 60–120Hz Material 3 Touch GUI + Stereo Speaker UI sounds** directly over Android via `ANI V26.12-RC4` (`SurfaceControl` + `AudioTrack` + exclusive `EVIOCGRAB` touch capture), with automatic native C **Volume Key Selector** fallback on Android <10 / headless! |
 | **Locked Recovery Display** (`EXIT 77` Safety) | **🛡️ Automatic Volume Key Fallback** | Never freezes recovery — switches automatically to `ANI`'s native Volume Key Selector from the same `aroma-config`. |
 
 > [!TIP]
@@ -226,7 +230,9 @@ NLSound scans hardware bus interfaces (`I2C`, `SoundWire`, `Slimbus`, `Platform`
 
 ## 🛠️ Step-by-Step Interactive Installer
 
-When flashing NLSound in your root manager, an interactive terminal menu lets you choose exactly what you want using your **Volume Buttons**:
+When flashing NLSound in **Magisk, KernelSU, APatch Manager (Android 10–17+)** or **Custom Recovery**, `ANI V26.12-RC4` launches the **full 60–120Hz AMOLED Modern Material 3 Touch GUI + Stereo Speaker UI sounds** so you can tap through all audio options, preview live changes, and restore saved `.anipreset` profiles with 1 tap!
+
+On **Android <10, headless ADB installs, or locked recovery displays**, `ANI` automatically falls back to its built-in **Volume-Key terminal menu** from the exact same `aroma-config`:
 
 <div align="center">
 <table>
@@ -259,7 +265,7 @@ When flashing NLSound in your root manager, an interactive terminal menu lets yo
 * **[VOL-]** — Select highlighted option / Skip step.
 
 > [!TIP]
-> **1-Click Profile Restore:** When updating the module, press **[VOL+]** at the first prompt to automatically restore your previous configuration in seconds!
+> **1-Click Profile Restore:** When updating the module, tap **Load Saved Preset** in the Touch GUI (or press **[VOL+]** at the first prompt in Volume-Key fallback mode) to automatically restore your previous configuration in seconds!
 
 ---
 
@@ -284,7 +290,7 @@ When flashing NLSound in your root manager, an interactive terminal menu lets yo
 2. Open **Magisk**, **KernelSU**, or **APatch** app.
 3. Go to the **Modules** section and select **Install from storage**.
 4. Select the downloaded `.zip` file.
-5. Follow the on-screen prompts using your **Volume Keys**.
+5. Tap through the **60–120Hz Material 3 Touch GUI** (with live Stereo Speaker UI sounds — automatic Volume-Key fallback on Android <10 / headless).
 6. Reboot your device after the installation finishes.
 
 ---

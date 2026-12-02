@@ -1,6 +1,11 @@
-[CENTER][SIZE=6][B][COLOR=#0099CC]NLSound[/COLOR] — AROMA-Next Edition ([COLOR=#0099CC]v4.5-AROMA-RC5[/COLOR])[/B][/SIZE]
-[SIZE=3]System-Level Android Hi-Fi Audio Enhancement Module — Powered by [B][COLOR=#0099CC]AROMA-Next-Installer (ANI) V26.11-RC5[/COLOR][/B] for Custom Recoveries & [B][COLOR=#00AA55]Magisk / KernelSU / APatch[/COLOR][/B][/SIZE]
-[COLOR=#7F8C8D][I]AMOLED Modern Material 3 Touch GUI • 1-Tap Audiophile Preset • 1-Tap Profile Restore • Live SmartPA/DAC Hardware Dashboard • Native BOOTMODE=1 VolKey Selector • Integrated ANF[/I][/COLOR][/CENTER]
+[CENTER][SIZE=6][B][COLOR=#0099CC]NLSound[/COLOR] — AROMA-Next Edition ([COLOR=#0099CC]v4.5-AROMA[/COLOR])[/B][/SIZE]
+[SIZE=3]System-Level Android Hi-Fi Audio Enhancement Module — Powered by [B][COLOR=#0099CC]AROMA-Next-Installer (ANI) V26.12-RC4[/COLOR][/B] — [B][COLOR=#00AA55]Full Touch GUI in BOTH Recovery & Magisk / KernelSU / APatch![/COLOR][/B][/SIZE]
+[COLOR=#7F8C8D][I]AMOLED Modern Material 3 Touch GUI Everywhere • Live Stereo Speaker UI Sounds • 1-Tap Audiophile Preset • 1-Tap Profile Restore • Live SmartPA/DAC Hardware Dashboard • Integrated ANF[/I][/COLOR][/CENTER]
+
+[CENTER][COLOR=#555555]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/COLOR][/CENTER]
+
+[CENTER][SIZE=4][B][COLOR=#E67E22]🚀 FULL TOUCH GUI EVERYWHERE — Bye-bye Volume-Key menus! (ANI V26.12-RC4)[/COLOR][/B][/SIZE][/CENTER]
+Flash [B]ANY[/B] ANI ZIP (Modules, AnyKernel3 Kernels, NLSound, Demo, ANF Filemanager, DFE+RO2RW) directly inside [B]Magisk, KernelSU & APatch Manager[/B] or [B]Custom Recovery[/B] — opens the [B]exact same 60–120Hz Material 3 Touch GUI + Stereo Speaker Audio[/B], with [B]1-Tap Recovery Handover[/B] ([ICODE]openrecoveryscript[/ICODE] + preset replay) for live partition writes! [I](Automatic Volume-Key fallback on Android <10 / headless.)[/I]
 
 [CENTER][COLOR=#555555]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/COLOR][/CENTER]
 
@@ -17,10 +22,10 @@
 [CENTER][COLOR=#555555]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/COLOR][/CENTER]
 
 [SIZE=5][B][COLOR=#0099CC]What is NLSound (AROMA-Next Edition)?[/COLOR][/B][/SIZE]
-[B]NLSound — AROMA-Next Edition[/B] is the official [B]AROMA-Next-Installer (ANI) V26.11-RC5[/B] edition of [URL=https://github.com/Briclyaz/NLSound]Briclyaz/NLSound v4.5[/URL]. It removes MMT-Extended and the legacy 200-line bash Volume Key menu in favor of [B]ONE single [ICODE]aroma-config[/ICODE][/B] that delivers:
+[B]NLSound — AROMA-Next Edition[/B] is the official [B]AROMA-Next-Installer (ANI) V26.12-RC4[/B] edition of [URL=https://github.com/Briclyaz/NLSound]Briclyaz/NLSound v4.5[/URL]. It removes MMT-Extended and the legacy 200-line bash Volume Key menu in favor of [B]ONE single [ICODE]aroma-config[/ICODE][/B] that delivers:
 [LIST]
-[*][B][COLOR=#0099CC]Custom Recovery (TWRP / OrangeFox / AERA / PitchBlack — BOOTMODE=0):[/COLOR][/B] Full 60–120Hz [B]AMOLED Modern Material 3 You Touch GUI[/B] (Monochrome White default + 8 Live Accents, 17 redesigned icons, Top Status Bar, 1-tap stay-open Appearance Bottom Sheet, lossless PNG screenshots) with a live SmartPA/DAC hardware dashboard, [B]1-Tap Audiophile Preset[/B], [B]1-Tap Profile Restore[/B], and all 15 audio tweaks cleanly grouped into [B]4 visual screens[/B]!
-[*][B][COLOR=#00AA55]Magisk / KernelSU / APatch App (BOOTMODE=1):[/COLOR][/B] Automatic native C [B]Volume Key Selector[/B] rendered straight from the exact same [ICODE]aroma-config[/ICODE] — complete with 48-column UTF-8 word-wrapping, [B]Go Back navigation[/B] ([ICODE]<- Go Back[/ICODE] / [ICODE]VOL-[/ICODE] long-press), and [ICODE]--preset[/ICODE] automation!
+[*][B][COLOR=#00AA55]Magisk / KernelSU / APatch Manager (BOOTMODE=1 — Android 10–17+):[/COLOR][/B] [B]Bye-bye Volume-Key menus![/B] Flashing inside your Root App launches the [B]full 60–120Hz AMOLED Modern Material 3 Touch GUI + Stereo Speaker Audio[/B] directly over Android (with automatic native C Volume Key Selector fallback on Android <10 / headless)!
+[*][B][COLOR=#0099CC]Custom Recovery (TWRP / OrangeFox / AERA / PitchBlack — BOOTMODE=0):[/COLOR][/B] Identical 60–120Hz [B]AMOLED Modern Material 3 You Touch GUI[/B] (8 Live Accents, 7 Fonts, 5 Live Sound Packs, Full-Screen Landscape Rotation, Top Status Bar, lossless PNG screenshots) with a live SmartPA/DAC hardware dashboard, [B]1-Tap Audiophile Preset[/B], [B]1-Tap Profile Restore[/B], and all 15 audio tweaks cleanly grouped into [B]4 visual screens[/B]!
 [*][B][COLOR=#9B59B6]Integrated AROMA-Next-Filemanager (ANF):[/COLOR][/B] Built right into the Setup Hub and 3-Dot Menu with 1-tap [B]Bootloop-Saver (Disable ALL Modules)[/B], Module Manager, Storage/System browser, ZIP Inspector, and Quick Reboot.
 [/LIST]
 
@@ -39,8 +44,8 @@
 [B]GitHub Repository & Releases:[/B] [URL=https://github.com/Miustone/NLSound]https://github.com/Miustone/NLSound[/URL]
 
 [LIST=1]
-[*]Download [B][COLOR=#00AA55]NLSound-v4.5-AROMA-RC5-Next.zip[/COLOR][/B] (or build locally via [ICODE]python build.py[/ICODE]).
-[*]Flash in [B]Custom Recovery[/B] (TWRP / OrangeFox / AERA → Material 3 Touch GUI) or in [B]Magisk / KernelSU / APatch[/B] (native Volume Key Selector).
+[*]Download the latest [B][COLOR=#00AA55]NLSound-AROMA-Next.zip[/COLOR][/B] from GitHub Releases (or build locally via [ICODE]python build.py[/ICODE]).
+[*]Flash in [B]Magisk / KernelSU / APatch Manager[/B] OR in [B]Custom Recovery[/B] (TWRP / OrangeFox / AERA) — full Material 3 Touch GUI opens in both!
 [*]Pick [B]Audiophile Recommended (1-Tap)[/B], [B]Custom Configuration[/B], or [B]Restore Previous Profile[/B].
 [*]Review the live summary, tap [B]Install Now[/B], and reboot!
 [/LIST]
@@ -51,6 +56,6 @@
 [LIST]
 [*][B]NLSound (AROMA-Next Edition):[/B] [URL=https://github.com/Miustone/NLSound]https://github.com/Miustone/NLSound[/URL]
 [*][B]Upstream Audio Engine:[/B] [URL=https://github.com/Briclyaz/NLSound]NLSound Team (Briclyaz/NLSound v4.5)[/URL]
-[*][B]Powered by AROMA-Next-Installer (ANI V26.11-RC5) & ANF:[/B] [URL=https://github.com/Miustone/AROMA-Next-Installer]GitHub[/URL] • [URL=https://xdaforums.com/t/aroma-next-installer.4809387/]XDA Thread[/URL]
+[*][B]Powered by AROMA-Next-Installer (ANI V26.12-RC4) & ANF:[/B] [URL=https://github.com/Miustone/AROMA-Next-Installer]GitHub[/URL] • [URL=https://xdaforums.com/t/aroma-next-installer.4809387/]XDA Thread[/URL]
 [*][B]Maintainer (AROMA-Next Edition):[/B] [URL=https://xdaforums.com/m/miustone.4756773/][COLOR=#00AA55]Miustone[/COLOR][/URL] (XDA & [URL=https://github.com/Miustone]GitHub[/URL])
 [/LIST]
